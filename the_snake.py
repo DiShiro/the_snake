@@ -44,8 +44,6 @@ clock = pygame.time.Clock()
 
 # Тут опишите все классы игры.
 class GameObject:
-    """Базовый класс для игровых объектов."""
-    
     def __init__(self, position=None, body_color=None):
         if position is None:
             self.position = (SCREEN_WIDTH // 2, SCREEN_HEIGHT // 2)
